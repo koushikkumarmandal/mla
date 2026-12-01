@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+  --font-bengali: "Noto Sans Bengali", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #070709;
+  --color-obsidian-surface: #111115;
+  --color-obsidian-elevated: #17171D;
+  --color-gold: #D4A853;
+  --color-gold-bright: #E8C57B;
+  --color-gold-dim: #8E6E2F;
+  --color-ivory: #F5F3EE;
+  --color-stone-muted: #9A9891;
+}
+
+@layer base {
+  html {
+    background-color: #070709;
+    color: #F5F3EE;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #070709;
+    color: #F5F3EE;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D4A853;
+    outline-offset: 2px;
+  }
+}
+
+/* Editorial surface helpers — solid translucent rgba without backdrop-filter over WebGL */
+.surface-panel {
+  background-color: rgba(13, 13, 17, 0.86);
+  border: 1px solid rgba(212, 168, 83, 0.16);
+}
+
+.surface-panel-strong {
+  background-color: rgba(11, 11, 15, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.hairline-gold {
+  background: linear-gradient(90deg, rgba(212, 168, 83, 0) 0%, rgba(212, 168, 83, 0.45) 50%, rgba(212, 168, 83, 0) 100%);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 168, 83, 0.28);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 168, 83, 0.55);
+}
+
+/* 3D Perspective Menu Utilities */
+.perspective-stage {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

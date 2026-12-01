@@ -1,0 +1,8 @@
+{
+  "name": "Arindam Chatterjee — MLA 190 Chinsurah",
+  "description": "Immersive 3D personal branding and civic transparency experience for Arindam Chatterjee, Member of Legislative Assembly, 190 Chinsurah Constituency, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
